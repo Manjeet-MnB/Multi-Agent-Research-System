@@ -71,18 +71,14 @@ Streamlit UI:
 streamlit run app.py
 ```
 
-CLI:
-```bash
-python pipeline.py
-```
+Screenshots:
 
----
+![1](https://github.com/user-attachments/assets/568569bf-6707-446f-9bc0-1e502df101b4)
+![2](https://github.com/user-attachments/assets/40c3ddcf-4db6-404e-a457-65a0f682dfb2)
+![3](https://github.com/user-attachments/assets/284bea1d-a44e-4f32-80a5-45371d5f319b)
+![4](https://github.com/user-attachments/assets/dd67d777-ab55-413b-80f7-f375ff285c11)
+![6](https://github.com/user-attachments/assets/8c70eaff-87a4-4b42-be96-5952f417813f)
 
-## 💼 Resume Line
-
-Built a multi-agent AI system using LangChain that automates research workflows with search, scraping, writing, and critique agents.
-
----
 
 ## ⭐ Support
 
