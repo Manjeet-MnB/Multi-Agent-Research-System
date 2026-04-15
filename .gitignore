@@ -1,0 +1,17 @@
+# ------------------------------
+# 🧠 ResearchMind AI - .gitignore
+# ------------------------------
+
+# 🔐 Environment variables (IMPORTANT)
+.env
+
+# 🐍 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Virtual environments
+.venv/
+venv/
+env/
